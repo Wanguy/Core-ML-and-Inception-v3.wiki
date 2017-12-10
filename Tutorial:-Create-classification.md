@@ -30,15 +30,15 @@ This tutorial uses the *Inception v3 model*, which you can download from Appleâ€
 
 After you download *GoogLeNetPlaces.mlmodel*, drag it from Finder into the *Resources* group in your projectâ€™s *Project Navigator*. Select this file, and wait for a moment. An arrow will appear when Xcode has generated the model class:
 
-![](https://ws1.sinaimg.cn/large/8d9b954dly1fmbygrywi5j224a1f4tlx.jpg)
+![](https://drive.google.com/uc?export=view&id=18H2YuqlDNW0tX_Wt4FcorZuEvb1Wlq8g)
 
 Click the arrow to see the generated class:
 
-![](https://ws1.sinaimg.cn/large/8d9b954dly1fmbykv8znej20ei0jg40z.jpg)
+<img src="https://drive.google.com/uc?export=view&id=1m5Dhty5MhiqSPi1ehxxkX5_q4xZdKU-a" style="zoom:50%"/>
 
 Xcode has generated input and output classes, and the main class `Inceptionv3`, which has a `model`property and two `prediction` methods.
 
-`Inception3Input` has a `Image` property of type `CVPixelBuffer`. The Vision framework will take care of converting our familiar image formats into the correct input type.
+`Inception3Input` has an `Image` property of type `CVPixelBuffer`. The Vision framework will take care of converting our familiar image formats into the correct input type.
 
 The Vision framework also converts `Inceptionv3Output` properties into its own `results` type, and manages calls to `prediction` methods, so out of all this generated code, *your* code will use only the `model`property.
 
